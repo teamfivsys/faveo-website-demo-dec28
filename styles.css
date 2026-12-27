@@ -296,3 +296,7 @@ img{display:block}
 .rb-btns{margin-top:10px}
 .rb-tiles{padding:10px 12px 12px}
 @media(max-width:560px){.hero-art{height:470px}.kinetic span{font-size:clamp(30px,9vw,38px)}.hero-browser{bottom:7%}.svc-visual{height:284px}}
+
+/* fresh2b fix: kinetic type fully clear of the red plane on desktop + mobile */
+.plane-red{right:-14%;top:36%;width:58%;height:44%;transform:rotate(5deg)}
+@media(max-width:560px){.plane-red{right:-18%;top:38%;width:66%;height:42%}}
