@@ -15,3 +15,7 @@ Upload the contents of this folder to any static hosting provider (Vercel, Netli
 - The header uses the supplied FAVEO logo (`assets/faveo-logo.png`, transparent); the footer keeps the CSS wordmark so it stays readable on dark backgrounds. Cinematic motion respects prefers-reduced-motion.
 
 No FIVSYS references are included. FAVEO is presented as an independent brand.
+
+## Cinematic preview layer
+
+The preview includes a short Faveo intro reveal, a staged hero entrance, scroll-triggered and scroll-linked choreography (including the statement-section word highlight), parallax layers and a scroll-progress bar. Everything is disabled under `prefers-reduced-motion`. The header and intro use `assets/faveo-logo.png` (transparent; shown on light surfaces); the dark footer keeps the CSS wordmark.
