@@ -12,6 +12,6 @@ Upload the contents of this folder to any static hosting provider (Vercel, Netli
 - Contact enquiries open WhatsApp (+91 73561 37106) with the visitor's details prefilled; the visitor taps Send in WhatsApp. The site itself stores and sends nothing.
 - Update the contact details and add real social profile links when available.
 - Replace the illustrative concept tiles with approved portfolio projects.
-- Add the supplied original logo asset if you want the exact logo image used. The current header uses a simple CSS-drawn red mark and FAVEO wordmark based on the reference image.
+- The header uses the supplied FAVEO logo (`assets/faveo-logo.png`, transparent); the footer keeps the CSS wordmark so it stays readable on dark backgrounds. Cinematic motion respects prefers-reduced-motion.
 
 No FIVSYS references are included. FAVEO is presented as an independent brand.

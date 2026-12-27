@@ -49,3 +49,53 @@ window.addEventListener('pointermove', (e) => {
     glow.style.top = `${e.clientY}px`;
   }
 }, { passive: true });
+
+/* cinematic layer: word-by-word hero entrance, staggered reveals, progress + parallax */
+const heroTitle = document.querySelector('.hero h1');
+if (heroTitle) {
+  let wordIndex = 0;
+  const wrapWords = (node) => {
+    [...node.childNodes].forEach((child) => {
+      if (child.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        child.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); }
+          else { const span = document.createElement('span'); span.className = 'w'; span.style.setProperty('--i', wordIndex++); span.textContent = part; frag.appendChild(span); }
+        });
+        node.replaceChild(frag, child);
+      } else if (child.nodeType === 1 && !child.classList.contains('red-dot')) { wrapWords(child); }
+    });
+  };
+  wrapWords(heroTitle);
+  const redDot = heroTitle.querySelector('.red-dot');
+  const heroWords = heroTitle.querySelectorAll('.w');
+  if (redDot && heroWords.length) heroWords[heroWords.length - 1].appendChild(redDot);
+}
+const staggerReveal = (selector) => {
+  document.querySelectorAll(selector).forEach((el, i) => {
+    el.classList.add('reveal');
+    el.style.transitionDelay = `${(i % 4) * 120}ms`;
+    observer.observe(el);
+  });
+};
+staggerReveal('.service-card');
+staggerReveal('.work-card');
+staggerReveal('.process-row');
+const statementTitle = document.querySelector('.statement h2');
+if (statementTitle) { statementTitle.classList.add('reveal'); observer.observe(statementTitle); }
+const scrollProgress = document.querySelector('.scroll-progress');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let scrollTicking = false;
+const updateOnScroll = () => {
+  const limit = document.documentElement.scrollHeight - window.innerHeight;
+  const ratio = limit > 0 ? window.scrollY / limit : 0;
+  if (scrollProgress) scrollProgress.style.transform = `scaleX(${ratio})`;
+  if (!reduceMotion.matches && window.innerWidth > 1000) {
+    const heroArt = document.querySelector('.hero-art');
+    if (heroArt && window.scrollY < 900) heroArt.style.transform = `translateY(${window.scrollY * 0.08}px)`;
+  }
+  scrollTicking = false;
+};
+window.addEventListener('scroll', () => { if (!scrollTicking) { scrollTicking = true; requestAnimationFrame(updateOnScroll); } }, { passive: true });
+updateOnScroll();
