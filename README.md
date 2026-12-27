@@ -23,3 +23,6 @@ The preview includes a short Faveo intro reveal, a staged hero entrance, scroll-
 ## v3 fix (Dec 28)
 - Footer now uses the exact Faveo logo (light variant of the supplied logo for the dark footer; red mark kept, wordmark in warm white).
 - Website/App service graphics rebuilt as finished mini browser/app mockups instead of plain wireframes.
+
+## Fresh UI rebuild (Dec 28)
+Loader kept exactly as-is. The rest of the site was rebuilt fresh as a dark cinematic UI: fixed header with the exact light logo, hero with word-stagger entrance and spinning orbit art, SVG-asterisk marquee, services with finished browser/phone/social/growth visuals (inline SVG icons only), scroll-scrubbed statement, three de-collided illustrative work concepts, four-step process, WhatsApp contact split (wa.me/917356137106, visitor taps Send in WhatsApp, nothing stored), and a footer with the exact light-variant logo. Reduced-motion safe; reveals have a timed fallback so content never sticks invisible.
