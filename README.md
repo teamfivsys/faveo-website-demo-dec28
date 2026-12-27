@@ -19,3 +19,7 @@ No FIVSYS references are included. FAVEO is presented as an independent brand.
 ## Cinematic preview layer
 
 The preview includes a short Faveo intro reveal, a staged hero entrance, scroll-triggered and scroll-linked choreography (including the statement-section word highlight), parallax layers and a scroll-progress bar. Everything is disabled under `prefers-reduced-motion`. The header and intro use `assets/faveo-logo.png` (transparent; shown on light surfaces); the dark footer keeps the CSS wordmark.
+
+## v3 fix (Dec 28)
+- Footer now uses the exact Faveo logo (light variant of the supplied logo for the dark footer; red mark kept, wordmark in warm white).
+- Website/App service graphics rebuilt as finished mini browser/app mockups instead of plain wireframes.

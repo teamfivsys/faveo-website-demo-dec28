@@ -93,3 +93,89 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1100;o
 .hero h1.cine-force .w{animation:none!important;opacity:1!important}
 .hero h1.cine-force em .w{color:#f01824!important;-webkit-text-fill-color:#f01824!important;background:none!important}
 .hero-art.cine-force .float-card{animation:float 5s ease-in-out infinite!important;opacity:1!important}
+
+/* v3 fixes: exact footer logo + finished service graphics */
+.footer-logo{height:42px;width:auto;display:block}
+.svc-browser{width:254px;max-width:94%;background:#fff;border:1px solid #e3ded9;border-radius:12px;box-shadow:0 18px 35px rgba(23,9,11,.13);overflow:hidden;transform:rotate(-4deg);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.service-card:hover .svc-browser{transform:rotate(0) translateY(-5px)}
+.svc-browser-bar{background:#17090b;color:#f3ece7;display:flex;align-items:center;gap:10px;padding:8px 11px}
+.dots{display:flex;gap:5px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#f01824}
+.dots i:nth-child(2){background:#f7f0e6}
+.dots i:nth-child(3){background:#8a7f7a}
+.svc-url{background:rgba(255,255,255,.13);border-radius:999px;font:700 8px Manrope,sans-serif;padding:4px 12px;letter-spacing:.4px}
+.svc-lock{margin-left:auto;color:#ff6b72;font-size:7px}
+.svc-web-body{display:grid;grid-template-columns:1.12fr .88fr;gap:10px;padding:13px 13px 10px}
+.svc-eyebrow{font:700 6.5px Manrope,sans-serif;letter-spacing:1.4px;color:#f01824}
+.svc-web-copy strong{display:block;font:800 17px/1.05 Manrope,sans-serif;color:#17090b;margin:6px 0;letter-spacing:-.5px}
+.svc-web-copy strong .dot{color:#f01824}
+.svc-web-copy p{margin:0 0 9px;font-size:8.5px;line-height:1.45;color:#7a7471}
+.svc-cta{display:inline-block;background:#f01824;color:#fff;font:700 8px Manrope,sans-serif;padding:6px 10px;border-radius:999px}
+.svc-web-art{position:relative;border-radius:9px;background:linear-gradient(145deg,#f01824,#ff5a3c 55%,#ffb03a);overflow:hidden;min-height:80px;display:grid;place-items:center}
+.svc-art-f{font:800 42px/1 Manrope,sans-serif;color:rgba(255,255,255,.94);letter-spacing:-2px}
+.svc-art-ring{position:absolute;width:62px;height:62px;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;right:-18px;top:-18px}
+.svc-art-chip{position:absolute;left:7px;bottom:7px;background:#fff;color:#17090b;font:700 7.5px Manrope,sans-serif;padding:4px 7px;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.svc-web-foot{display:flex;gap:14px;padding:8px 13px 11px;border-top:1px solid #eee9e5;font:700 8px Manrope,sans-serif;color:#5f5957}
+.svc-web-foot .sq{display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:5px}
+.sq.red{background:#f01824}.sq.dark{background:#17090b}.sq.light{background:#ddd5cf}
+.svc-phone{width:102px;height:180px;border:4px solid #211719;border-radius:18px;background:#fff;box-shadow:0 18px 30px rgba(23,24,25,.20);position:relative;transform:rotate(6deg);transition:transform .5s cubic-bezier(.16,1,.3,1);overflow:hidden}
+.service-card:hover .svc-phone{transform:rotate(0) translateY(-5px)}
+.svc-phone-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:34px;height:9px;background:#211719;border-radius:0 0 8px 8px;z-index:2}
+.svc-appscreen{padding:19px 9px 9px;display:flex;flex-direction:column;gap:6px;height:100%}
+.svc-app-head{display:flex;align-items:center;gap:7px}
+.svc-avatar{width:22px;height:22px;border-radius:50%;background:#f01824;color:#fff;display:grid;place-items:center;font:800 11px Manrope,sans-serif;flex:none}
+.svc-app-head small{display:block;font-size:5.5px;color:#9a9491;letter-spacing:.8px}
+.svc-app-head b{font:800 10px Manrope,sans-serif;color:#17090b}
+.svc-bell{margin-left:auto;width:7px;height:7px;border-radius:50%;background:#ffb03a;flex:none}
+.svc-app-hero{background:linear-gradient(140deg,#17090b,#3a1418);color:#fff;border-radius:10px;padding:8px 10px}
+.svc-app-hero small{font:700 5.5px Manrope,sans-serif;letter-spacing:1.2px;color:#ffb9bd}
+.svc-app-hero strong{display:block;font:800 12px/1.15 Manrope,sans-serif;margin:3px 0 6px}
+.svc-progress{display:block;height:5px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.svc-progress i{display:block;width:68%;height:100%;background:#f01824;border-radius:99px}
+.svc-row{display:flex;align-items:center;gap:7px;background:#f8f5f2;border:1px solid #eee7e2;border-radius:9px;padding:5px 8px}
+.svc-row b{display:block;font-size:8.5px;color:#17090b}
+.svc-row small{font-size:6.5px;color:#96908d}
+.svc-row em{margin-left:auto;font-style:normal;color:#f01824;font-weight:700;font-size:12px}
+.svc-ico{width:18px;height:18px;border-radius:6px;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:800;flex:none}
+.svc-ico.red{background:#f01824}.svc-ico.dark{background:#17090b}
+.svc-app-cta{margin-top:auto;background:#f01824;color:#fff;text-align:center;font:700 8.5px Manrope,sans-serif;padding:8px;border-radius:9px}
+@media(max-width:700px){.svc-browser{width:244px}.svc-phone{height:176px}.footer-logo{height:36px}}
+@media(prefers-reduced-motion:reduce){.svc-browser,.svc-phone{transform:none}}
+
+/* v3.1 fit fixes */
+.web-graphic,.app-graphic{height:198px}
+.svc-browser{width:240px;transform:rotate(-3deg)}
+.service-card:hover .svc-browser{transform:rotate(0) translateY(-4px)}
+.svc-browser-bar{padding:7px 10px}
+.svc-web-body{padding:11px 12px 8px}
+.svc-web-copy strong{font-size:16px}
+.svc-web-copy p{font-size:8px;margin-bottom:7px}
+.svc-cta{padding:5px 9px}
+.svc-web-art{min-height:72px}
+.svc-web-foot{padding:7px 12px 9px}
+.svc-phone{width:100px;height:188px;transform:rotate(4deg)}
+.service-card:hover .svc-phone{transform:rotate(0) translateY(-4px)}
+.svc-appscreen{padding:17px 9px 9px;gap:6px}
+.svc-avatar{width:20px;height:20px;font-size:10px}
+.svc-app-head b{font-size:9.5px}
+.svc-app-hero{padding:9px 10px}
+.svc-app-hero strong{font-size:12px}
+.svc-row{padding:6px 8px}
+.svc-app-cta{padding:7px}
+@media(max-width:700px){.svc-browser{width:234px}.svc-phone{height:184px}}
+
+/* v3.2 phone fit */
+.svc-appscreen{padding:16px 9px 8px;gap:5px}
+.svc-app-head b{font-size:10px}
+.svc-app-hero{padding:8px 9px}
+.svc-app-hero strong{font-size:12px;margin:3px 0 5px}
+.svc-row{padding:5px 8px}
+
+/* v3.3 phone text fit */
+.svc-app-head b,.svc-row b{white-space:nowrap}
+.svc-app-hero strong{font-size:13px}
+/* v3.4 phone cta fit */
+.svc-appscreen{padding:14px 9px 7px;gap:4px}
+.svc-app-hero{padding:7px 9px}
+.svc-row{padding:4px 8px}
+.svc-app-cta{padding:6px}
